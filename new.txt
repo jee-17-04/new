@@ -1,2 +1,3 @@
-sales 1=1000
+sales 1=7000
 sales 2=3000
+sales 3=10000
